@@ -2,10 +2,6 @@
 
 An AI-powered FinTech Customer Support Assistant built with Retrieval-Augmented Generation (RAG) that answers customer queries strictly from six official FinBase financial policy documents, complete with verified source citations, conversation memory, and hallucination safeguards.
 
-## Live Demo & Deliverables
-- **Live Application URL:** *(Add your Vercel URL after deployment)*
-- **Backend API Docs:** *(Add your Render URL + `/docs`)*
-- **Explanation Video:** *(Add your ≤5-minute video link)*
 
 ## System Architecture
 
