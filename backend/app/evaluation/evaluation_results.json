@@ -1,0 +1,277 @@
+{
+  "retrieval_comparison": [
+    {
+      "top_k": 3,
+      "use_category_filter": false,
+      "precision_at_k": 0.9333,
+      "recall_at_k": 0.9333,
+      "mrr": 0.9333
+    },
+    {
+      "top_k": 4,
+      "use_category_filter": false,
+      "precision_at_k": 0.9333,
+      "recall_at_k": 0.9333,
+      "mrr": 0.9333
+    },
+    {
+      "top_k": 4,
+      "use_category_filter": true,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  ],
+  "e2e_summary": {
+    "total_questions": 20,
+    "answer_accuracy": 0.6667,
+    "citation_accuracy": 0.8,
+    "abstention_accuracy": 1.0,
+    "hallucination_rate_on_unanswerable": 0.0
+  },
+  "detailed": [
+    {
+      "id": 1,
+      "type": "direct_factual",
+      "question": "What is the minimum fixed deposit amount?",
+      "answerable": true,
+      "abstained": true,
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "passed": false,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 2,
+      "type": "numerical",
+      "question": "What is the senior citizen FD interest rate for a 1-year to less than 2-year tenure?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "Senior citizen depositors aged 60 years and above receive an extra **0.50% p.a.** over the regular rate of **7.50% p.a.**, earning an effective rate of **8.00% p.a.** on a 1 to 2-y"
+    },
+    {
+      "id": 3,
+      "type": "conditional",
+      "question": "What is the penalty for premature withdrawal of a fixed deposit?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "If you break or liquidate your Fixed Deposit prematurely, a penalty of **1.00%** is deducted from the contracted interest rate applicable for the period the FD actually remained op"
+    },
+    {
+      "id": 4,
+      "type": "direct_factual",
+      "question": "What is the standard daily UPI transaction limit?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_2.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "Under Section 1, the standard daily UPI limit is \u20b91,00,000 or a maximum of 20 outbound transactions per rolling 24-hour window."
+    },
+    {
+      "id": 5,
+      "type": "conditional",
+      "question": "What are the UPI limits after resetting my PIN?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_2.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "During the first 24 hours after resetting your UPI PIN, a security cooling period is enforced which restricts outward UPI payments to a maximum cumulative limit of \u20b95,000."
+    },
+    {
+      "id": 6,
+      "type": "paraphrased",
+      "question": "How long does it take for a failed UPI payment to be auto-reversed?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_2.pdf"
+      ],
+      "passed": false,
+      "answer_preview": "Failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines."
+    },
+    {
+      "id": 7,
+      "type": "direct_factual",
+      "question": "What are the joining and annual fees for the FinBase Neo Credit Card?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_3.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "No, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees under Section 1.1."
+    },
+    {
+      "id": 8,
+      "type": "numerical",
+      "question": "What is the cashback rate on the FinBase Neo Credit Card?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_3.pdf"
+      ],
+      "passed": false,
+      "answer_preview": "Based on the provided FinBase knowledge base, the FinBase Neo Credit Card offers a flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions. \n\nPle"
+    },
+    {
+      "id": 9,
+      "type": "direct_factual",
+      "question": "Is the FinBase savings account a zero balance account?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_4.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "Yes, the FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum Average Balance (MAB) requirement, and customers face zero penalty fees or a"
+    },
+    {
+      "id": 10,
+      "type": "numerical",
+      "question": "What is the interest rate on a FinBase savings account?",
+      "answerable": true,
+      "abstained": true,
+      "sources": [
+        "sample_4.pdf"
+      ],
+      "passed": false,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 11,
+      "type": "conditional",
+      "question": "What is the foreclosure charge if I close my personal loan within 18 months?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_5.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure charge is 3% of the outstanding principa"
+    },
+    {
+      "id": 12,
+      "type": "numerical",
+      "question": "What is the processing fee for a FinBase personal loan?",
+      "answerable": true,
+      "abstained": true,
+      "sources": [
+        "sample_5.pdf"
+      ],
+      "passed": false,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 13,
+      "type": "direct_factual",
+      "question": "Which Officially Valid Documents (OVD) are accepted for KYC?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_6.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "Under Section 2, FinBase accepts the following 5 Officially Valid Documents (OVD) for KYC:\n\n1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar).\n2. PAN Card (Manda"
+    },
+    {
+      "id": 14,
+      "type": "multi_condition",
+      "question": "What are the requirements for completing Video KYC?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_6.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "To complete Video KYC verification, you must meet the following requirements:\n\n* **Original physical PAN card** in hand (laminated original card; screenshots or photocopies are str"
+    },
+    {
+      "id": 15,
+      "type": "direct_factual",
+      "question": "How quickly should unauthorized or fraudulent transactions be reported?",
+      "answerable": true,
+      "abstained": false,
+      "sources": [
+        "sample_6.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "Under Section 5, third-party electronic fraud should be reported within 3 calendar days of receiving the transaction alert to qualify for Zero Liability (100% refund)."
+    },
+    {
+      "id": 16,
+      "type": "unanswerable",
+      "question": "Does FinBase offer a 30-year home loan?",
+      "answerable": false,
+      "abstained": true,
+      "sources": [
+        "sample_1.pdf",
+        "sample_5.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 17,
+      "type": "unanswerable",
+      "question": "Can I buy cryptocurrency directly through my FinBase savings account?",
+      "answerable": false,
+      "abstained": true,
+      "sources": [
+        "sample_4.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 18,
+      "type": "unanswerable",
+      "question": "What is the interest rate on FinBase gold loans?",
+      "answerable": false,
+      "abstained": true,
+      "sources": [
+        "sample_5.pdf",
+        "sample_3.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 19,
+      "type": "unanswerable",
+      "question": "Does FinBase provide international student education loans?",
+      "answerable": false,
+      "abstained": true,
+      "sources": [
+        "sample_1.pdf",
+        "sample_5.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    },
+    {
+      "id": 20,
+      "type": "unanswerable",
+      "question": "What is the price of FinBase stock on the NSE today?",
+      "answerable": false,
+      "abstained": true,
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "passed": true,
+      "answer_preview": "I couldn't find information about this in the provided FinBase knowledge base. Please contact FinBase customer support for clarification."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "type": "direct_factual",
+    "question": "What is the minimum fixed deposit amount?",
+    "expected_source": "sample_1.pdf",
+    "expected_keywords": ["1,000"],
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "type": "numerical",
+    "question": "What is the senior citizen FD interest rate for a 1-year to less than 2-year tenure?",
+    "expected_source": "sample_1.pdf",
+    "expected_keywords": ["8.00", "senior"],
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "type": "conditional",
+    "question": "What is the penalty for premature withdrawal of a fixed deposit?",
+    "expected_source": "sample_1.pdf",
+    "expected_keywords": ["premature", "penalty"],
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "type": "direct_factual",
+    "question": "What is the standard daily UPI transaction limit?",
+    "expected_source": "sample_2.pdf",
+    "expected_keywords": ["1,00,000"],
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "type": "conditional",
+    "question": "What are the UPI limits after resetting my PIN?",
+    "expected_source": "sample_2.pdf",
+    "expected_keywords": ["5,000", "24"],
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "type": "paraphrased",
+    "question": "How long does it take for a failed UPI payment to be auto-reversed?",
+    "expected_source": "sample_2.pdf",
+    "expected_keywords": ["T+1", "reversal"],
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "type": "direct_factual",
+    "question": "What are the joining and annual fees for the FinBase Neo Credit Card?",
+    "expected_source": "sample_3.pdf",
+    "expected_keywords": ["Neo", "0"],
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "type": "numerical",
+    "question": "What is the cashback rate on the FinBase Neo Credit Card?",
+    "expected_source": "sample_3.pdf",
+    "expected_keywords": ["1%"],
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "type": "direct_factual",
+    "question": "Is the FinBase savings account a zero balance account?",
+    "expected_source": "sample_4.pdf",
+    "expected_keywords": ["zero", "balance"],
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "type": "numerical",
+    "question": "What is the interest rate on a FinBase savings account?",
+    "expected_source": "sample_4.pdf",
+    "expected_keywords": ["%"],
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "type": "conditional",
+    "question": "What is the foreclosure charge if I close my personal loan within 18 months?",
+    "expected_source": "sample_5.pdf",
+    "expected_keywords": ["3%", "18%", "GST"],
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "type": "numerical",
+    "question": "What is the processing fee for a FinBase personal loan?",
+    "expected_source": "sample_5.pdf",
+    "expected_keywords": ["processing", "%"],
+    "answerable": true
+  },
+  {
+    "id": 13,
+    "type": "direct_factual",
+    "question": "Which Officially Valid Documents (OVD) are accepted for KYC?",
+    "expected_source": "sample_6.pdf",
+    "expected_keywords": ["Aadhaar", "Passport"],
+    "answerable": true
+  },
+  {
+    "id": 14,
+    "type": "multi_condition",
+    "question": "What are the requirements for completing Video KYC?",
+    "expected_source": "sample_6.pdf",
+    "expected_keywords": ["PAN", "Video"],
+    "answerable": true
+  },
+  {
+    "id": 15,
+    "type": "direct_factual",
+    "question": "How quickly should unauthorized or fraudulent transactions be reported?",
+    "expected_source": "sample_6.pdf",
+    "expected_keywords": ["fraud", "report"],
+    "answerable": true
+  },
+  {
+    "id": 16,
+    "type": "unanswerable",
+    "question": "Does FinBase offer a 30-year home loan?",
+    "expected_source": null,
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": 17,
+    "type": "unanswerable",
+    "question": "Can I buy cryptocurrency directly through my FinBase savings account?",
+    "expected_source": null,
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": 18,
+    "type": "unanswerable",
+    "question": "What is the interest rate on FinBase gold loans?",
+    "expected_source": null,
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": 19,
+    "type": "unanswerable",
+    "question": "Does FinBase provide international student education loans?",
+    "expected_source": null,
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": 20,
+    "type": "unanswerable",
+    "question": "What is the price of FinBase stock on the NSE today?",
+    "expected_source": null,
+    "expected_keywords": [],
+    "answerable": false
+  }
+]
